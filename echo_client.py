@@ -29,6 +29,7 @@ def main():
         print("Error: could not connect to the server. Check the IP address and port.")
         return
 
+    print("\nConnected to server\n")
     print("\nSupported queries:")
     for q in QUERIES:
         print(" -", q)
