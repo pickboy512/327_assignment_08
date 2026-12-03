@@ -1,0 +1,146 @@
+[
+  {
+    "house": "House A",
+    "appliance": "refrigerator1",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "dz1-j08-7iw-xzt",
+    "parent_asset_uid": "3v1-0ch-c4m-41w",
+    "key": "ACS712 - Fridge1 Current"
+  },
+  {
+    "house": "House A",
+    "appliance": "refrigerator1",
+    "sensor": "temperature",
+    "unit": "C",
+    "asset_uid": "39g-108-cm0-bq5",
+    "parent_asset_uid": "3v1-0ch-c4m-41w",
+    "key": "mlx90614 - Fridge1 Temp"
+  },
+  {
+    "house": "House A",
+    "appliance": "refrigerator1",
+    "sensor": "moisture",
+    "unit": "%",
+    "asset_uid": "q4z-903-f1f-478",
+    "parent_asset_uid": "3v1-0ch-c4m-41w",
+    "key": "DHT11 - Fridge1 Moisture"
+  },
+  {
+    "house": "House A",
+    "appliance": "refrigerator2",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "31c51351-f98c-4160-be44-271701292693",
+    "parent_asset_uid": "dccf1f59-caa4-488e-a988-12d3c6dd2975",
+    "key": "ACS712 - Fridge1 Current 1 dccf1f59-caa4-488e-a988-12d3c6dd2975"
+  },
+  {
+    "house": "House A",
+    "appliance": "refrigerator2",
+    "sensor": "temperature",
+    "unit": "C",
+    "asset_uid": "19ef4afc-a4fe-427e-854e-b178a3664fad",
+    "parent_asset_uid": "dccf1f59-caa4-488e-a988-12d3c6dd2975",
+    "key": "mlx90614 - Fridge1 Temp 1 dccf1f59-caa4-488e-a988-12d3c6dd2975"
+  },
+  {
+    "house": "House A",
+    "appliance": "refrigerator2",
+    "sensor": "moisture",
+    "unit": "%",
+    "asset_uid": "0d9a32f4-5623-4635-9fb7-c4fe82c7b208",
+    "parent_asset_uid": "dccf1f59-caa4-488e-a988-12d3c6dd2975",
+    "key": "DHT11 - Fridge1 Moisture 1 dccf1f59-caa4-488e-a988-12d3c6dd2975"
+  },
+  {
+    "house": "House A",
+    "appliance": "dishwasher",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "8xp-fj5-dmb-7d8",
+    "parent_asset_uid": "56u-l0n-76r-v15",
+    "key": "ACS712 - Dishwasher Current"
+  },
+  {
+    "house": "House A",
+    "appliance": "dishwasher",
+    "sensor": "water",
+    "unit": "L",
+    "asset_uid": "427-83f-0bj-jn1",
+    "parent_asset_uid": "56u-l0n-76r-v15",
+    "key": "YF-S201 - Dishwasher Water"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator1",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "f9p-cn2-189-192",
+    "parent_asset_uid": "15u-k20-zf0-c1z",
+    "key": "Refrigerator Electricity"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator1",
+    "sensor": "moisture",
+    "unit": "%",
+    "asset_uid": "f9p-cn2-189-192",
+    "parent_asset_uid": "15u-k20-zf0-c1z",
+    "key": "Moisture Meter - Refrigerator Moisture"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator1",
+    "sensor": "temperature",
+    "unit": "C",
+    "asset_uid": "f9p-cn2-189-192",
+    "parent_asset_uid": "15u-k20-zf0-c1z",
+    "key": "Thermistor"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator2",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "58g-761-2kz-p8x",
+    "parent_asset_uid": "591-445-161-x1g",
+    "key": "Second Refrigerator Electricity"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator2",
+    "sensor": "moisture",
+    "unit": "%",
+    "asset_uid": "58g-761-2kz-p8x",
+    "parent_asset_uid": "591-445-161-x1g",
+    "key": "Moisture Meter - Second Refrigerator Moisture"
+  },
+  {
+    "house": "House B",
+    "appliance": "refrigerator2",
+    "sensor": "temperature",
+    "unit": "C",
+    "asset_uid": "58g-761-2kz-p8x",
+    "parent_asset_uid": "591-445-161-x1g",
+    "key": "Second Refrigerator Temperature"
+  },
+  {
+    "house": "House B",
+    "appliance": "dishwasher",
+    "sensor": "current",
+    "unit": "A",
+    "asset_uid": "c7k-74z-uh0-hqy",
+    "parent_asset_uid": "f68-px4-17g-8cl",
+    "key": "Dishwasher Electricity"
+  },
+  {
+    "house": "House B",
+    "appliance": "dishwasher",
+    "sensor": "water",
+    "unit": "L",
+    "asset_uid": "c7k-74z-uh0-hqy",
+    "parent_asset_uid": "f68-px4-17g-8cl",
+    "key": "Dishwasher Water"
+  }
+]
