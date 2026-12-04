@@ -78,5 +78,3 @@ def load_sensor_config(path="devices.json"):
     return SensorConfig(items)
 
 
-# Loaded once when the server starts
-SENSOR_CONFIG = load_sensor_config()

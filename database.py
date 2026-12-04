@@ -1,7 +1,7 @@
 import psycopg2
 
 import config
-from lib.data_models import SENSOR_CONFIG, SensorDataRow
+from lib.data_models import SensorDataRow
 from lib.enums import House, Source
 from datetime import datetime, timedelta, timezone
 
@@ -24,14 +24,14 @@ def query_db(db_url, uids, sensor_type, start, end):
     # Use the sensor metadata to pull the right values out of each row
     readings = []
     for row in rows:
-        readings += SENSOR_CONFIG.parse(row, sensor_type)
+        readings += config.SENSOR_CONFIG.parse(row, sensor_type)
     return readings
 
 
 def fetch_readings(sensor_type, start, end):
     """Get readings from both databases between start and end."""
-    house_a_uids = SENSOR_CONFIG.asset_uids(sensor_type, House.A)
-    house_b_uids = SENSOR_CONFIG.asset_uids(sensor_type, House.B)
+    house_a_uids = config.SENSOR_CONFIG.asset_uids(sensor_type, House.A)
+    house_b_uids = config.SENSOR_CONFIG.asset_uids(sensor_type, House.B)
 
     # Database A contains House A data and shared House B data after sharing started.
     readings = query_db(
